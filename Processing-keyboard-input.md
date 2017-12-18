@@ -1,19 +1,19 @@
 **Contents**<br/>
-&emsp;[At a glance](#At-a-glance)<br/>
-&emsp;&emsp;[Application scenarios](#Application-scenarios)<br/>
-&emsp;[Keyboard function categories](#Keyboard-function-categories)<br/>
-&emsp;&emsp;[Support functions](#Support-functions)<br/>
-&emsp;&emsp;&emsp;[KbName()](#KbName)<br/>
-&emsp;&emsp;&emsp;[ListenChar()](#ListenChar)<br/>
-&emsp;&emsp;[KbCheck functions](#KbCheck-functions)<br/>
-&emsp;&emsp;&emsp;[Example](#Example-KbCheck-functions)<br/>
-&emsp;&emsp;[KbQueue functions](#KbQueue-functions)<br/>
-&emsp;&emsp;&emsp;[Example](#Example-KbQueue-functions)<br/>
-&emsp;&emsp;[KbEvent functions](#KbEvent-functions)<br/>
-&emsp;&emsp;&emsp;[Example](#Example-KbQueue-KbEvent-functions)<br/>
-&emsp;&emsp;[GetChar functions](#GetChar-functions)<br/>
-&emsp;[Mouse and keyboard devices](#Mouse-and-keyboard-devices)<br/>
-&emsp;[Timing aspects](#Timing-aspects)<br/>
+&emsp;[At a glance](#at-a-glance)<br/>
+&emsp;&emsp;[Application scenarios](#application-scenarios)<br/>
+&emsp;[Keyboard function categories](#keyboard-function-categories)<br/>
+&emsp;&emsp;[Support functions](#support-functions)<br/>
+&emsp;&emsp;&emsp;[KbName()](#kbname)<br/>
+&emsp;&emsp;&emsp;[ListenChar()](#listenchar)<br/>
+&emsp;&emsp;[KbCheck functions](#kbcheck-functions)<br/>
+&emsp;&emsp;&emsp;[Example](#example-kbcheck-functions)<br/>
+&emsp;&emsp;[KbQueue functions](#kbqueue-functions)<br/>
+&emsp;&emsp;&emsp;[Example](#example-kbqueue-functions)<br/>
+&emsp;&emsp;[KbEvent functions](#kbevent-functions)<br/>
+&emsp;&emsp;&emsp;[Example](#example-kbqueuekbevent-functions)<br/>
+&emsp;&emsp;[GetChar functions](#getchar-functions)<br/>
+&emsp;[Mouse and keyboard devices](#mouse-and-keyboard-devices)<br/>
+&emsp;[Timing aspects](#timing-aspects)<br/>
 
 
 # At a glance
