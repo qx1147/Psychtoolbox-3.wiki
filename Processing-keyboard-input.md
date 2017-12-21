@@ -116,11 +116,11 @@ try
   %    or editor and mess things up there.
   KbReleaseWait();
   Screen('CloseAll');
-catch
+catch e
   %--- An error occurred: Emergency cleanup.
   KbReleaseWait();
   Screen('CloseAll');
-  psychrethrow(psychlasterror);  
+  rethrow(e);  
 end
 ```
 
@@ -219,12 +219,12 @@ try
   %    or editor and mess things up there.
   KbReleaseWait();
   Screen('CloseAll');
-catch
+catch e
   %--- An error occurred: Emergency cleanup.
   KbQueueRelease();
   KbReleaseWait();
   Screen('CloseAll');
-  psychrethrow(psychlasterror);
+  rethrow(e);
 end
 ```
 
@@ -348,12 +348,12 @@ try
   KbReleaseWait();
   Screen('CloseAll');
   fprintf('Trigger(%u) = %.3f s\n', [1:length(triggerTi);triggerTi-triggerTi(1)]);
-catch
+catch e
   %--- An error occurred: Emergency cleanup.
   KbQueueRelease();
   KbReleaseWait();
   Screen('CloseAll');
-  psychrethrow(psychlasterror);
+  rethrow(e);
 end
 ```
 
