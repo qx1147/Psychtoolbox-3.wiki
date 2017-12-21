@@ -111,15 +111,15 @@ try
       fprintf('Valid response (response=%u, RT=%u ms).\n',responseIdx, round(RT*1000));
     end
   end % next trial
-  Screen('CloseAll');
-  %--- Before ending the script, make sure that all keys are released, so
+  %--- Before closing the window, make sure that all keys are released, so
   %    no key presses "fall through" to the MATLAB's command window 
   %    or editor and mess things up there.
   KbReleaseWait();
+  Screen('CloseAll');
 catch
   %--- An error occurred: Emergency cleanup.
-  Screen('CloseAll');
   KbReleaseWait();
+  Screen('CloseAll');
   psychrethrow(psychlasterror);  
 end
 ```
@@ -212,18 +212,18 @@ try
       fprintf('Valid response (response=%u, RT=%u ms).\n', responseIdx, round(RT*1000));
     end
   end % next trial
-  Screen('CloseAll');
   %--- Shut down event queue processing so that the event buffer cannot overflow.
   KbQueueRelease();
-  %--- Before ending the script, make sure that all keys are released, so
+  %--- Before closing the window, make sure that all keys are released, so
   %    no key presses "fall through" to the MATLAB's command window 
   %    or editor and mess things up there.
   KbReleaseWait();
+  Screen('CloseAll');
 catch
   %--- An error occurred: Emergency cleanup.
-  Screen('CloseAll');
   KbQueueRelease();
   KbReleaseWait();
+  Screen('CloseAll');
   psychrethrow(psychlasterror);
 end
 ```
@@ -340,19 +340,19 @@ try
       triggerTi(end+1) = ev.Time;
     end
   end
-  Screen('CloseAll');
-  fprintf('Trigger(%u) = %.3f s\n', [1:length(triggerTi);triggerTi-triggerTi(1)]);
   %--- Shut down event queue processing so that the event buffer cannot overflow.
   KbQueueRelease();
-  %--- Before ending the script, make sure that all keys are released, so
+  %--- Before closing the window, make sure that all keys are released, so
   %    no key presses "fall through" to the MATLAB's command window 
   %    or editor and mess things up there.
   KbReleaseWait();
+  Screen('CloseAll');
+  fprintf('Trigger(%u) = %.3f s\n', [1:length(triggerTi);triggerTi-triggerTi(1)]);
 catch
   %--- An error occurred: Emergency cleanup.
-  Screen('CloseAll');
   KbQueueRelease();
   KbReleaseWait();
+  Screen('CloseAll');
   psychrethrow(psychlasterror);
 end
 ```
