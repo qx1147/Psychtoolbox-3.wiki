@@ -31,7 +31,7 @@ Regarding the timing of keyboard processing, higher timing accuracies usually co
 ## Application scenarios
 
 * At the very time when or while a key is pressed, the script can actually call a keyboard function and is not busy doing other things like, for example, waiting for a scheduled flip to execute or waiting for heavy computations to finish.<br/>
-&rarr; Use [KbCheck functions](#kbCheck-functions), as they are the easiest to use. Timing accuracy is usually at least 6ms (±3ms), if the key is pressed down *while* the script is checking for keyboard input. If the script is checking for keyboard input in a tight loop, timing accuracy is usually even in the sub-millisecond range.
+&rarr; Use [KbCheck functions](#kbcheck-functions), as they are the easiest to use. Timing accuracy is usually at least 6ms (±3ms), if the key is pressed down *while* the script is checking for keyboard input. If the script is checking for keyboard input in a tight loop, timing accuracy is usually even in the sub-millisecond range.
 
 * The script is busy with presenting the stimulus or doing other things, and permanently checking for keyboard input in between is cumbersome if not impossible. Keys might even have been released already before the script can check for keyboard input.<br/>
 &rarr; Use [KbQueue functions](#kbqueue-functions), as they collect keyboard events while the script is doing other things. The script can still tell, post-hoc and usually with sub-millisecond accuracy, when key events have occurred.
